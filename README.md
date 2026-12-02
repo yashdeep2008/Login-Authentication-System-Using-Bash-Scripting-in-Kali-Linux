@@ -1,0 +1,2 @@
+# Login-Authentication-System-Using-Bash-Scripting-in-Kali-Linux
+The Login Authentication System is a Bash-based security project developed in Kali Linux. It provides a basic login mechanism that verifies user credentials before granting access.  The system allows users to log in using a username and password. It checks the entered credentials against predefined authentication details and displays appropriate
